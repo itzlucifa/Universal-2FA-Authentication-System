@@ -1,0 +1,5 @@
+pyotp
+python-dotenv
+flask
+flask-cors
+flask-limiter
